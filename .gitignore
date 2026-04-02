@@ -1,0 +1,40 @@
+# Rust
+target/
+Cargo.lock
+**/*.rs.bk
+*.pdb
+
+# Environment
+.env
+.env.local
+.env.*.local
+.env.*.sh
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+.directory
+
+# Logs
+*.log
+logs/
+
+# API Keys (security)
+GEMINI_API_KEY
+API_KEY
+secret*
+.credentials/
+
+# Development
+debug/
+*.o
+*.so
+*.dylib
